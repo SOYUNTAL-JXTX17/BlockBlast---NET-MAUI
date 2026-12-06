@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="BlockBlast_V2.INTERFAZ.IntPartida"
+             Title="IntPartida">
+    <VerticalStackLayout 
+        x:Name="contenedorPrincipal"
+        VerticalOptions="Fill"
+        HorizontalOptions="Fill"
+        Spacing="10"
+        Padding="10"
+        BackgroundColor="Black">
+
+        <HorizontalStackLayout
+            VerticalOptions="Fill"
+            HorizontalOptions="End">
+
+            <Label
+                Text="Record máximo: "
+                FontSize="18"
+                TextColor="DarkGray"/>
+
+            <Label
+                x:Name="labelRecordMaximo"
+                
+                Text="0"
+                FontSize="18"
+                TextColor="DarkGray" />
+
+        </HorizontalStackLayout>
+
+        <HorizontalStackLayout
+            VerticalOptions="Fill"
+            HorizontalOptions="Center">
+
+            <Label
+                Text="Record: "
+                FontSize="24"
+                TextColor="White"/>
+
+            <Label
+                x:Name="labelRecord"
+                Text="0"
+                FontSize="24"
+                TextColor="White" />
+
+        </HorizontalStackLayout>
+
+        <VerticalStackLayout
+            VerticalOptions="Center"
+            HorizontalOptions="Center">
+
+            <StackLayout
+                x:Name="layoutTabla"
+                Orientation="Vertical"
+                VerticalOptions="Center"
+                HorizontalOptions="Center">
+
+            </StackLayout>
+
+            <StackLayout
+                Orientation="Horizontal"
+                VerticalOptions="Fill"
+                HorizontalOptions="Fill">
+
+                <StackLayout
+                    x:Name="layoutSpawnerBloques"
+                    Orientation="Vertical"
+                    VerticalOptions="Fill"
+                    HorizontalOptions="FillAndExpand"
+                    HeightRequest="300">
+
+                </StackLayout>
+            </StackLayout>
+        </VerticalStackLayout>
+
+    </VerticalStackLayout>
+</ContentPage>

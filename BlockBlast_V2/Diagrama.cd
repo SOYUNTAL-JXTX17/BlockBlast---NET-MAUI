@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="BlockBlast_V2.INTERFAZ.Menu">
+    <Position X="14.5" Y="1.25" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAABAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAQAAA=</HashCode>
+      <FileName>INTERFAZ\Menu.xaml.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BlockBlast_V2.INTERFAZ.IntPartida">
+    <Position X="11.5" Y="0.75" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>AAgECIAAQAACAAACIAAIAAGAUAAABAAABAAAAAAAAAA=</HashCode>
+      <FileName>INTERFAZ\IntPartida.xaml.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BlockBlast_V2.MECANICA.Calculos">
+    <Position X="5.25" Y="0.75" Width="2.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>MECANICA\Calculos.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BlockBlast_V2.MECANICA.Controladores">
+    <Position X="5.75" Y="2" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAACAABAAAAAAAAAAAEAAA=</HashCode>
+      <FileName>MECANICA\Controladores.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BlockBlast_V2.MECANICA.Partida">
+    <Position X="5.75" Y="3.75" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAEAAAAAAAAAAACAAAAAAAAAAAACAAAAAAAAA=</HashCode>
+      <FileName>MECANICA\Partida.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BlockBlast_V2.OBJETOS.Bloque">
+    <Position X="8.75" Y="0.5" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAE=</HashCode>
+      <FileName>OBJETOS\Bloque.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BlockBlast_V2.OBJETOS.TablaBloques">
+    <Position X="8.75" Y="2.75" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAEBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>OBJETOS\TablaBloques.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>
